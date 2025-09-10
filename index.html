@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayane Misraoui | Développeur Logiciel & Étudiant</title>
+    <meta name="description" content="Portfolio de Rayane Misraoui, étudiant en génie logiciel et développeur de logiciels passionné par les algorithmes et la conception d'applications.">
+    <meta name="keywords" content="Rayane Misraoui, Portfolio, Développeur Logiciel, Génie Logiciel, Java, C++, Python, Algorithmes, Projets">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="profile.jpg" alt="Logo" class="logo-avatar" onerror="this.onerror=null;this.src='profile.png';">
+                <span class="logo-initials">RM</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="checkbox" title="Changer de thème">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round"></div>
+                </label>
+            </div>
+        </nav>
+        <section class="hero" id="accueil">
+            <img class="avatar" src="profile.jpg" alt="Photo Étudiant" onerror="this.onerror=null;this.src='profile.png';">
+            <h1 class="name">Rayane Misraoui</h1>
+            <h2 class="title">Développeur Logiciel | Étudiant en Génie Logiciel</h2>
+            <p class="hero-desc">Passionné par la conception de logiciels, l'optimisation d'algorithmes et la création d'applications robustes et performantes.</p>
+            <div class="social-icons">
+                <a href="#" title="LinkedIn" class="icon-link">LinkedIn</a>
+                <a href="#" title="GitHub" class="icon-link">GitHub</a>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="about card" id="about">
+            <h2>À propos de moi</h2>
+            <p>Étudiant en génie logiciel, je suis passionné par la résolution de problèmes complexes et la conception d'architectures logicielles efficaces. Mon objectif est de construire des applications fiables et optimisées.</p>
+        </section>
+        <section class="skills card" id="skills">
+            <h2>Compétences</h2>
+            <ul class="skills-list">
+                <li><span class="skill-icon">☕</span> Java</li>
+                <li><span class="skill-icon">⚙️</span> C++</li>
+                <li><span class="skill-icon">🐍</span> Python</li>
+                <li><span class="skill-icon">🧠</span> Algorithmes</li>
+                <li><span class="skill-icon">📦</span> Git & GitHub</li>
+                <li><span class="skill-icon">🗃️</span> Bases de Données</li>
+            </ul>
+        </section>
+        <section class="projects card" id="projects">
+            <h2>Projets</h2>
+            <div class="project-list">
+                <div class="project-card">
+                    <h3>Utilitaire de Compression</h3>
+                    <p>Un outil en ligne de commande pour compresser et décompresser des fichiers avec des algorithmes optimisés.</p>
+                    <button class="project-link" data-title="Utilitaire de Compression" data-desc="Ce projet est un outil en ligne de commande développé en Java, utilisant des algorithmes comme Huffman et LZW pour offrir une compression de fichiers efficace. L'accent a été mis sur la performance et la gestion optimisée de la mémoire." data-tech="Java, Algorithmes de compression">En savoir plus</button>
+                </div>
+                <div class="project-card">
+                    <h3>Application de Bureau</h3>
+                    <p>Application multiplateforme pour la gestion de tâches personnelles, construite avec JavaFX.</p>
+                    <button class="project-link" data-title="Application de Bureau" data-desc="Une application de gestion de tâches (To-Do list) développée avec Java et l'interface graphique JavaFX. Elle permet de créer, modifier, et supprimer des tâches, de les marquer comme terminées et de les sauvegarder localement. L'architecture suit le modèle MVC." data-tech="Java, JavaFX, MVC">En savoir plus</button>
+                </div>
+                <div class="project-card">
+                    <h3>Système de Gestion de BD</h3>
+                    <p>Un mini-système pour gérer les données d'une bibliothèque, avec une interface simple.</p>
+                    <button class="project-link" data-title="Système de Gestion de BD" data-desc="Ce projet simule un système de gestion de base de données pour une bibliothèque. Développé en Python avec SQLite, il permet de gérer les livres, les emprunts et les utilisateurs via une interface en ligne de commande simple et intuitive." data-tech="Python, SQL, SQLite">En savoir plus</button>
+                </div>
+            </div>
+        </section>
+        <section class="cv card" id="cv">
+            <h2>CV</h2>
+            <a href="cv.pdf" class="cv-btn" download>Télécharger mon CV</a>
+        </section>
+        <section class="contact card" id="contact">
+            <h2>Contact</h2>
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Votre nom" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <textarea name="message" placeholder="Votre message" required></textarea>
+                <button type="submit" class="contact-btn">Envoyer</button>
+            </form>
+            <div class="contact-links">
+                <a href="mailto:rayane@email.com">Email</a> |
+                <a href="#">LinkedIn</a> |
+                <a href="#">GitHub</a>
+            </div>
+        </section>
+    </main>
+    <!-- Modale pour les détails du projet -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+            <p><strong>Technologies utilisées :</strong> <span id="modal-tech"></span></p>
+            <a href="#" id="modal-link" class="project-link" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
